@@ -4,5 +4,5 @@ Protocols Manager is a plugin to GLPI which allows you to make customizable PDFs
 ### Table of contents
 1. [Installation or updating](https://github.com/mateusznitka/protocolsmanager/wiki/Instalation-or-updating)
 2. [Assign inventory to user](https://github.com/mateusznitka/protocolsmanager/wiki/Assign-inventory-to-user)
-3. [Quick Start](https://github.com/mateusznitka/protocolsmanager/wiki/Quick-start)
+3. [Using the plugin](https://github.com/mateusznitka/protocolsmanager/wiki/Using-the-plugin)
 4. Advanced template editing
