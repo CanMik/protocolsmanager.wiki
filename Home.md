@@ -2,6 +2,7 @@
 Protocols Manager is a plugin to GLPI which allows you to make customizable PDFs with user inventory. You can make for example inventory or damage report.
 
 ### Table of contents
-1. Instalation
-2. [Quick Start](https://github.com/mateusznitka/protocolsmanager/wiki/Quick-start)
-3. [Assign inventory to user](https://github.com/mateusznitka/protocolsmanager/wiki/Assign-inventory-to-user)
+1. Installation
+2. [Assign inventory to user](https://github.com/mateusznitka/protocolsmanager/wiki/Assign-inventory-to-user)
+3. [Quick Start](https://github.com/mateusznitka/protocolsmanager/wiki/Quick-start)
+4. Advanced template editing
