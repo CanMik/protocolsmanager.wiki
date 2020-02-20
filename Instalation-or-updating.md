@@ -16,3 +16,6 @@ Make sure to set proper path to GLPI.
 After unzip, go to your browser and GLPI -> Setup -> Plugins. You should see Protocols Manager on the list. Click on 'install' button and next on 'activate'. 
 
 ![setup](https://raw.githubusercontent.com/mateusznitka/protocolsmanager/master/docs/img/setup.gif)
+
+## Updating
+You can make update in same way as installation. Unzip and replace files in plugin directory, and in browser, go to GLPI -> Setup -> Plugins. You should see 'to update' status on list. Click on 'update' and 'activate'.
