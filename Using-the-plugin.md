@@ -17,8 +17,6 @@ As you can see, there are few sections:
 If you want to create or edit templates, go to Setup -> Plugins -> Protocols Manager.
 To create new template, just fill empty fields and select options you want and click save. To edit template, choose one from list above and click edit.
 
-> _Note: I strongly recommend using landscape orientation if you are using serial and inventory number in separate columns and you are making comments, because columns has fixed size and no word-breaking (html2pdf library restrictions)._
-
 ![config](https://raw.githubusercontent.com/mateusznitka/protocolsmanager/master/docs/img/config.gif)
 
 ## Creating protocol
