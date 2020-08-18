@@ -7,11 +7,12 @@ As you can see, there are few sections:
 1. Logo (optional) - **for now is 10:1 fixed aspect ratio**
 2. Number of protocol - **name of file in DB**
 3. City and date - **configurable**
-4. Name - **configurable**
-5. Table of items
-6. Content - **configurable**
-7. Signature
-8. Footer - **configurable**
+4. Name - **configurable and mandatory**
+5. Upper content - **configurable and optional**
+6. Table of items
+7. Content - **configurable and optional**
+8. Signature
+9. Footer - **configurable**
 
 ## Template create or edit
 If you want to create or edit templates, go to Setup -> Plugins -> Protocols Manager.
